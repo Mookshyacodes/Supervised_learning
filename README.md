@@ -3,7 +3,8 @@ from pypandoc import convert_text
 readme = """# Laptop Price Prediction | Machine Learning Project
 
 A complete Python regression project to analyse laptop specifications, compare machine-learning models.
-
+Source of data: Kaggle
+https://www.kaggle.com/datasets/yaesnurma/laptop-dataset-in-e-commerce-labeled?select=05_extract_usage_purpose_features.csv
 ---
 
 ## Project Files
