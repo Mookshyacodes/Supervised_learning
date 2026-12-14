@@ -1,4 +1,4 @@
-"""# Laptop Price Prediction Using Machine Learning
+Laptop Price Prediction Using Machine Learning
 
 A student-friendly regression project that uses laptop specifications to predict laptop prices. The project explores the dataset, cleans and prepares the data, compares three regression algorithms, tunes a Random Forest model, evaluates predictions, and identifies influential features.
 
